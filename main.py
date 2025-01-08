@@ -6,6 +6,19 @@ from datetime import date, datetime, time
 
 async def main (
 ) -> None:
+    # キリ番祝ひ
+    ...
+
+    # 投稿報知
+    ...
+
+    # クエリ処理
+    ...
+
+
+async def schedule_task (
+        dt_tuple:   tuple[int | None, int | None, int | None, int | None, int | None, int | None],
+) -> None:
     ...
 
 

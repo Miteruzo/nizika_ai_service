@@ -1,3 +1,6 @@
 [submodule "nizika_ai"]
 	path = nizika_ai
 	url = https://git.miteruzo.com/miteruzo/nizika_ai
+[submodule "nizika_nico"]
+	path = nizika_nico
+	url = https://git.miteruzo.com/miteruzo/nizika_nico.git

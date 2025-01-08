@@ -6,13 +6,21 @@ from datetime import date, datetime, time
 
 async def main (
 ) -> None:
-    # キリ番祝ひ
     ...
 
-    # 投稿報知
+
+async def queries_to_answers (
+) -> None:
     ...
 
-    # クエリ処理
+
+async def kiriban (
+) -> None:
+    ...
+
+
+async def report_nico (
+) -> None:
     ...
 
 
